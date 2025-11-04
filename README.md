@@ -6,6 +6,10 @@ A Model Context Protocol (MCP) server for Apache Airflow with Bearer token authe
 > 
 > This fork enhances the original MCP server with **Bearer token authentication support**, making it compatible with Astronomer Cloud and other token-based Airflow deployments.
 
+<a href="https://glama.ai/mcp/servers/@nikhil-ganage/mcp-server-airflow-token">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@nikhil-ganage/mcp-server-airflow-token/badge" alt="Server Airflow Token MCP server" />
+</a>
+
 ## Key Enhancements
 
 - ✅ **Bearer Token Authentication** - Primary authentication method for modern Airflow deployments
